@@ -1,0 +1,17 @@
+{
+  "name": "AR_RIFT.Diagnostics",
+  "rootNamespace": "ARRift.Diagnostics",
+  "references": [
+    "AR_RIFT.Core",
+    "AR_RIFT.Settings"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

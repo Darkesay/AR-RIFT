@@ -1,0 +1,31 @@
+{
+  "name": "AR_RIFT.Editor",
+  "rootNamespace": "ARRift.Editor",
+  "references": [
+    "AR_RIFT.Core",
+    "AR_RIFT.Settings",
+    "AR_RIFT.Diagnostics",
+    "AR_RIFT.Audio",
+    "AR_RIFT.Portal",
+    "AR_RIFT.Creature",
+    "AR_RIFT.AR",
+    "AR_RIFT.Simulation",
+    "AR_RIFT.Gameplay",
+    "AR_RIFT.UI",
+    "Unity.InputSystem",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.CoreUtils",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AR_RIFT.UI",
+  "rootNamespace": "ARRift.UI",
+  "references": [
+    "AR_RIFT.Core",
+    "AR_RIFT.Settings",
+    "AR_RIFT.Diagnostics",
+    "AR_RIFT.Gameplay",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

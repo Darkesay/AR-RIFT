@@ -1,0 +1,29 @@
+{
+  "name": "AR_RIFT.Tests.EditMode",
+  "rootNamespace": "ARRift.Tests.EditMode",
+  "references": [
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "AR_RIFT.Core",
+    "AR_RIFT.Settings",
+    "AR_RIFT.Diagnostics",
+    "AR_RIFT.Portal",
+    "AR_RIFT.Creature",
+    "AR_RIFT.Gameplay"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

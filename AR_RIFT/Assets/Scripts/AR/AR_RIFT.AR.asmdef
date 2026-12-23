@@ -1,0 +1,21 @@
+{
+  "name": "AR_RIFT.AR",
+  "rootNamespace": "ARRift.AR",
+  "references": [
+    "AR_RIFT.Core",
+    "AR_RIFT.Settings",
+    "AR_RIFT.Diagnostics",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "Unity.XR.Management"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

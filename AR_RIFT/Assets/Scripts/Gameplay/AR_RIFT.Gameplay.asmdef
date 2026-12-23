@@ -1,0 +1,25 @@
+{
+  "name": "AR_RIFT.Gameplay",
+  "rootNamespace": "ARRift.Gameplay",
+  "references": [
+    "AR_RIFT.Core",
+    "AR_RIFT.Settings",
+    "AR_RIFT.Diagnostics",
+    "AR_RIFT.Audio",
+    "AR_RIFT.Portal",
+    "AR_RIFT.Creature",
+    "AR_RIFT.AR",
+    "AR_RIFT.Simulation",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AR RIFT Delivery Manifest",
+  "description": "Engineering delivery manifest, audit resolution tracker, and creature concept reference for the native Unity 6.3 LTS AR RIFT Android project located in /AR_RIFT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
